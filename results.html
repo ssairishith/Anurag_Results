@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anurag University - Semester Result</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #ffffff;
+            margin: 0;
+            padding: 0;
+            color: #000;
+        }
+
+        .page {
+            width: 1000px;
+            margin: 30px auto;
+        }
+
+        /* ---------- HEADER ---------- */
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo-text {
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* ---------- STUDENT INFO ---------- */
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+
+        .info-block {
+            width: 30%;
+            font-size: 13px;
+        }
+
+        .info-label {
+            color: #777;
+            margin-bottom: 5px;
+        }
+
+        .info-value {
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* ---------- GPA BOX ---------- */
+        .gpa-box {
+            width: 100%;
+            text-align: center;
+            margin: 40px 0 30px;
+        }
+
+        .gpa-pill {
+            display: inline-block;
+            padding: 15px 60px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            background: #fafafa;
+            font-weight: bold;
+        }
+
+        /* ---------- SEMESTER ---------- */
+        .semester {
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        /* ---------- TABLE ---------- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        thead th {
+            background: #1e2f4f;
+            color: #fff;
+            padding: 10px;
+            font-size: 13px;
+            border: 1px solid #1e2f4f;
+        }
+
+        tbody td {
+            border: 1px solid #777;
+            padding: 8px;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        tbody td.course {
+            text-align: left;
+        }
+
+        .status {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* ---------- FOOTER ---------- */
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+
+        .footer-pill {
+            padding: 15px 40px;
+            border-radius: 12px;
+            background: #f7f7f7;
+            border: 1px solid #eee;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .exam-results-title {
+            text-align: center;
+            font-size: 15px;
+            font-weight: bold;
+            margin: 0 0 20px 0;
+            background: #1E2F4F;
+            color: #fff;
+            padding: 40px 0;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .results-box {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="page">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo">
+            <img src="https://media.campx.in/aupulse/institutions/images/bffa75ee-df02-49b5-b3bb-c143783146f4.png" style="width: auto; height: 60px;">
+           
+        </div>
+    </div>
+
+    <div class="results-box">
+        <div class="exam-results-title">Exam Results</div>
+        <!-- STUDENT INFO -->
+        <div class="info-row">
+            <div class="info-block">
+                <div class="info-label">Hallticket number</div>
+                <div class="info-value">24EG107B51</div>
+            </div>
+
+            <div class="info-block" style="text-align:center;">
+                <div class="info-label">Student Name</div>
+                <div class="info-value">SALENDRA SAI RISHITH</div>
+            </div>
+
+            <div class="info-block" style="text-align:right;">
+                <div class="info-label">Program</div>
+                <div class="info-value">
+                    B TECH in ARTIFICIAL<br>
+                    INTELLIGENCE AND<br>
+                    MACHINE LEARNING
+                </div>
+            </div>
+        </div>
+
+        <!-- GPA -->
+        <div class="gpa-box">
+            <div class="gpa-pill">CGPA : 8.00</div>
+        </div>
+
+        <!-- SEMESTER -->
+        <div class="semester">Semester - 1</div>
+
+        <!-- TABLE -->
+        <table>
+            <thead>
+            <tr>
+                <th>S.No.</th>
+                <th>Course Code</th>
+                <th>Course Name</th>
+                <th>Credits</th>
+                <th>Grade</th>
+                <th>Status</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>1</td>
+                <td>EMIT01</td>
+                <td class="course">Linear Algebra and Calculus</td>
+                <td>4.00</td>
+                <td>A</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>EMDIX06</td>
+                <td class="course">Engineering Chemistry</td>
+                <td>3.00</td>
+                <td>C</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>EMITX04</td>
+                <td class="course">Basic Electrical and Electronics Engineering</td>
+                <td>2.00</td>
+                <td>B+</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>EMAT02</td>
+                <td class="course">Programming in C</td>
+                <td>3.00</td>
+                <td>B</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>EVAT21</td>
+                <td class="course">Joy of Engineering-I</td>
+                <td>3.00</td>
+                <td>A+</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>EMDIX06P</td>
+                <td class="course">Engineering Chemistry Lab</td>
+                <td>1.00</td>
+                <td>B+</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>EMITX04P</td>
+                <td class="course">Basic Electrical and Electronics Engineering Lab</td>
+                <td>1.00</td>
+                <td>A</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>EMAT02P</td>
+                <td class="course">Programming in C Lab</td>
+                <td>1.00</td>
+                <td>A+</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td>EAETX23</td>
+                <td class="course">Effective Communication Skills Lab</td>
+                <td>1.00</td>
+                <td>O</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td>ESET25</td>
+                <td class="course">Data Analytics Practices Lab</td>
+                <td>1.00</td>
+                <td>A+</td>
+                <td class="status">P</td>
+            </tr>
+            </tbody>
+        </table>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div class="footer-pill">SGPA : 7.80</div>
+            <div class="footer-pill">Total secured credits : 20 / 20</div>
+        </div>
+
+        <!-- STUDENT INFO -->
+        <div class="info-row">
+            <div class="info-block">
+                <div class="info-label">Hallticket number</div>
+                <div class="info-value">24EG107B51</div>
+            </div>
+
+            <div class="info-block" style="text-align:center;">
+                <div class="info-label">Student Name</div>
+                <div class="info-value">SALENDRA SAI RISHITH</div>
+            </div>
+
+            <div class="info-block" style="text-align:right;">
+                <div class="info-label">Program</div>
+                <div class="info-value">
+                    B TECH in ARTIFICIAL<br>
+                    INTELLIGENCE AND<br>
+                    MACHINE LEARNING
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- SEMESTER -->
+        <div class="semester">Semester - 2</div>
+
+        <!-- TABLE -->
+        <table>
+            <thead>
+            <tr>
+                <th>S.No.</th>
+                <th>Course Code</th>
+                <th>Course Name</th>
+                <th>Credits</th>
+                <th>Grade</th>
+                <th>Status</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>1</td>
+                <td>EMIT02</td>
+                <td class="course">Math - 2</td>
+                <td>4.00</td>
+                <td>A</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>EMDIX08</td>
+                <td class="course">Physics</td>
+                <td>3.00</td>
+                <td>A+</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>EMAT03</td>
+                <td class="course">Data Structures</td>
+                <td>3.00</td>
+                <td>B+</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>EAETX24</td>
+                <td class="course">English Language Skills</td>
+                <td>2.00</td>
+                <td>B+</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>EVAT22</td>
+                <td class="course">Joy of Engineering - II</td>
+                <td>2.00</td>
+                <td>A</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>ESET26</td>
+                <td class="course">Generative AI</td>
+                <td>3.00</td>
+                <td>A</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>EMDIX08P</td>
+                <td class="course">Engineering Physics Lab</td>
+                <td>1.00</td>
+                <td>O</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>EMAT03P</td>
+                <td class="course">Data Structures Lab</td>
+                <td>1.00</td>
+                <td>A+</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td>EAETX24P</td>
+                <td class="course">English Language Skills Lab</td>
+                <td>1.00</td>
+                <td>A</td>
+                <td class="status">P</td>
+            </tr>
+            </tbody>
+        </table>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div class="footer-pill">SGPA : 8.10</div>
+            <div class="footer-pill">Total secured credits : 20 / 20</div>
+        </div>
+
+        <!-- STUDENT INFO -->
+        <div class="info-row">
+            <div class="info-block">
+                <div class="info-label">Hallticket number</div>
+                <div class="info-value">24EG107B51</div>
+            </div>
+
+            <div class="info-block" style="text-align:center;">
+                <div class="info-label">Student Name</div>
+                <div class="info-value">SALENDRA SAI RISHITH</div>
+            </div>
+
+            <div class="info-block" style="text-align:right;">
+                <div class="info-label">Program</div>
+                <div class="info-value">
+                    B TECH in ARTIFICIAL<br>
+                    INTELLIGENCE AND<br>
+                    MACHINE LEARNING
+                </div>
+            </div>
+        </div>
+
+
+        <!-- SEMESTER -->
+        <div class="semester">Semester - 3</div>
+
+        <!-- TABLE -->
+        <table>
+            <thead>
+            <tr>
+                <th>S.No.</th>
+                <th>Course Code</th>
+                <th>Course Name</th>
+                <th>Credits</th>
+                <th>Grade</th>
+                <th>Status</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>1</td>
+                <td>EMAT04</td>
+                <td class="course">Advance Data Structures</td>
+                <td>3.00</td>
+                <td>B+</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>EMAT05</td>
+                <td class="course">Python Programming</td>
+                <td>3.00</td>
+                <td>A</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>ESET27</td>
+                <td class="course">AI</td>
+                <td>3.00</td>
+                <td>A</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>EMITX05</td>
+                <td class="course">Computer Organisation and Architecture</td>
+                <td>3.00</td>
+                <td>B+</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>EMAT06</td>
+                <td class="course">Computer Oriented Statistical Methods</td>
+                <td>3.00</td>
+                <td>A</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>EAETX25</td>
+                <td class="course">Communicative English</td>
+                <td>2.00</td>
+                <td>A</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>EVAT23</td>
+                <td class="course">Integrated Projects - I</td>
+                <td>1.00</td>
+                <td>A+</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>EMAT04P</td>
+                <td class="course">Advanced Data Structures Lab</td>
+                <td>1.00</td>
+                <td>A+</td>
+                <td class="status">P</td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td>EMAT05P</td>
+                <td class="course">Python Programming Lab</td>
+                <td>1.00</td>
+                <td>A</td>
+                <td class="status">P</td>
+            </tr>
+            </tbody>
+        </table>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div class="footer-pill">SGPA : 7.85</div>
+            <div class="footer-pill">Total secured credits : 20 / 20</div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
